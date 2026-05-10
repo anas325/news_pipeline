@@ -1,0 +1,5 @@
+pyspark==3.5.1
+beautifulsoup4==4.12.3
+langdetect==1.0.9
+psycopg2-binary==2.9.9
+great-expectations==0.18.19
